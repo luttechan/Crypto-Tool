@@ -1,4 +1,4 @@
-# Universal Pack Crypto Tool
+# Crypto Tool
 
 A small local encryption/decryption utility for AnkiVoice asset packs and general local files.
 
